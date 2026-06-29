@@ -2,7 +2,7 @@
 A dynamic sketch pad built with HTML, CSS (Flexbox), and JavaScript. This project is part of The Odin Project Foundations curriculum and focuses on DOM manipulation, event handling, and Flexbox layout techniques.
 
 ## 🚀 Features
-- 16×16 default grid generated entirely with JavaScript  
+- 16×16 (in this case) default grid generated entirely with JavaScript  
 - Hover-to-draw interaction (pixel-style sketching)  
 - Clear button to reset the board  
 - Resize button to generate a new grid (up to 100×100)  
